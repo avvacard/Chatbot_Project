@@ -1,18 +1,18 @@
-# 🤖 RAG-Powered PDF Chatbot
+# RAG-Powered PDF Chatbot
 
 A production-ready intelligent chatbot that uses Retrieval-Augmented Generation (RAG) to answer questions based on your PDF documents. Built with FastAPI, React, and OpenAI, this application enables natural conversations about document content with source citations.
 
-## ✨ Features
+##  Features
 
-- **📄 PDF Document Processing**: Automatically processes PDFs and creates a searchable knowledge base
-- **🔍 Intelligent Search**: Uses keyword-based retrieval to find relevant information across documents
-- **💬 Natural Conversations**: Clean, intuitive chat interface with markdown support
-- **📚 Source Citations**: Every answer includes references to source documents and specific sections
-- **⚡ Real-time Responses**: Fast API responses with streaming support
-- **🔧 Admin Panel**: Monitor system status and rebuild the knowledge base on demand
-- **🎨 Modern UI**: Responsive React frontend with clean design and smooth animations
+- **PDF Document Processing**: Automatically processes PDFs and creates a searchable knowledge base
+- **Intelligent Search**: Uses keyword-based retrieval to find relevant information across documents
+- **Natural Conversations**: Clean, intuitive chat interface with markdown support
+- **Source Citations**: Every answer includes references to source documents and specific sections
+- **Real-time Responses**: Fast API responses with streaming support
+- **Admin Panel**: Monitor system status and rebuild the knowledge base on demand
+- **Modern UI**: Responsive React frontend with clean design and smooth animations
 
-## 🏗️ Architecture
+## Architecture
 
 ### Backend (Python/FastAPI)
 - **FastAPI** for high-performance API endpoints
@@ -28,13 +28,13 @@ A production-ready intelligent chatbot that uses Retrieval-Augmented Generation 
 - **React Icons** for UI elements
 - Responsive design with CSS
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
 - **Python 3.8+**
 - **Node.js 16+**
-- **OpenAI API Key** ([Get one here](https://platform.openai.com/api-keys))
+- **OpenAI API Key** 
 
 ### Installation
 
@@ -158,7 +158,7 @@ POST /admin/rebuild
 # Reprocesses all PDFs and rebuilds the database
 ```
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 ### Backend
 | Technology | Purpose |
@@ -177,7 +177,7 @@ POST /admin/rebuild
 | React Markdown | Markdown rendering |
 | React Icons | Icon library |
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 CHATBOT/
@@ -202,7 +202,7 @@ CHATBOT/
 └── README.md              # This file
 ```
 
-## 🔧 Configuration Options
+##  Configuration Options
 
 ### Chunking Strategy
 Modify in `simple_rag.py`:
@@ -222,7 +222,7 @@ Modify in `frontend/src/App.js`:
 const API_BASE_URL = process.env.REACT_APP_API_URL || 'http://localhost:8000';
 ```
 
-## 🧪 Development
+##  Development
 
 ### Running Tests
 ```bash
@@ -245,7 +245,7 @@ cd frontend
 npm run format
 ```
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### Common Issues
 
@@ -267,7 +267,7 @@ npm run format
 - Check your OpenAI account billing
 - Monitor usage in OpenAI dashboard
 
-## 🔐 Security Considerations
+##  Security Considerations
 
 - **Never commit `.env` files** - Add to `.gitignore`
 - **Protect your OpenAI API key** - Use environment variables
@@ -275,7 +275,7 @@ npm run format
 - **Rate limiting** - Consider implementing API rate limits for production
 - **Input validation** - Validate user inputs on backend
 
-## 📊 Performance Tips
+##  Performance Tips
 
 1. **Optimize chunk size** based on your document type
 2. **Increase max_chunks** for more comprehensive answers (uses more tokens)
@@ -283,7 +283,7 @@ npm run format
 4. **Implement caching** for frequently asked questions
 5. **Add pagination** for large document sets
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are welcome! Here's how you can help:
 
@@ -299,24 +299,17 @@ Contributions are welcome! Here's how you can help:
 - Add comments for complex logic
 - Update README for new features
 
-## 📝 License
+##  License
 
 This project is open source and available under the [MIT License](LICENSE).
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - Built with [OpenAI GPT](https://openai.com/)
 - Inspired by modern RAG architectures
 - UI design influenced by contemporary chat interfaces
 
-## 📧 Support
-
-For questions or issues:
-- Open an issue on GitHub
-- Check existing issues for solutions
-- Review the troubleshooting section
-
-## 🗺️ Roadmap
+##  Roadmap
 
 Future enhancements:
 - [ ] Support for multiple document formats (DOCX, TXT, MD)
@@ -329,16 +322,3 @@ Future enhancements:
 - [ ] Batch document upload via UI
 - [ ] Advanced search filters
 - [ ] Export conversation history
-
-## 💡 Use Cases
-
-- **HR Policy Assistant**: Answer employee questions about company policies
-- **Technical Documentation**: Help developers find API documentation
-- **Legal Document Analysis**: Query contracts and legal documents
-- **Educational Content**: Create study aids from textbooks
-- **Research Papers**: Navigate academic literature
-- **Customer Support**: Provide instant answers from knowledge bases
-
----
-
-**Built with ❤️ using FastAPI, React, and OpenAI**

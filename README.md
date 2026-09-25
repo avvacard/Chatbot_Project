@@ -1,14 +1,13 @@
 # RAG-Powered PDF Chatbot
 
-A production-ready intelligent chatbot that uses Retrieval-Augmented Generation (RAG) to answer questions based on your PDF documents. Built with FastAPI, React, and OpenAI, this application enables natural conversations about document content with source citations.
+A research-prototype chatbot that uses Retrieval-Augmented Generation (RAG) to answer questions based on your PDF documents. Built with FastAPI, React, and OpenAI, this application enables natural conversations about document content with source citations.
 
 ##  Features
 
 - **PDF Document Processing**: Automatically processes PDFs and creates a searchable knowledge base
 - **Intelligent Search**: Uses keyword-based retrieval to find relevant information across documents
 - **Natural Conversations**: Clean, intuitive chat interface with markdown support
-- **Source Citations**: Every answer includes references to source documents and specific sections
-- **Real-time Responses**: Fast API responses with streaming support
+- **Source Citations**: Answers list the source documents they were drawn from, with a preview of the matching text
 - **Admin Panel**: Monitor system status and rebuild the knowledge base on demand
 - **Modern UI**: Responsive React frontend with clean design and smooth animations
 
@@ -155,7 +154,7 @@ GET /admin/status
 **Rebuild Knowledge Base:**
 ```bash
 POST /admin/rebuild
-# Reprocesses all PDFs and rebuilds the database
+# Reprocesses all PDFs and rebuilds the in-memory knowledge base
 ```
 
 ##  Technology Stack
@@ -224,26 +223,7 @@ const API_BASE_URL = process.env.REACT_APP_API_URL || 'http://localhost:8000';
 
 ##  Development
 
-### Running Tests
-```bash
-# Backend tests
-cd backend
-pytest
-
-# Frontend tests
-cd frontend
-npm test
-```
-
-### Code Formatting
-```bash
-# Backend
-black backend/
-
-# Frontend
-cd frontend
-npm run format
-```
+There are no automated tests yet. Planned next: unit tests for chunking and retrieval, and an evaluation set of real questions with known answers and source documents.
 
 ##  Troubleshooting
 
